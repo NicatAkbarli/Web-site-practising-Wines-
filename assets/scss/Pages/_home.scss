@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.Container {
+    width: 100%;
+    background-color: yellow;
+
+    &_cont {
+        width: 70%;
+        margin: 0 auto;
+        .Our-Products{
+            background-color: aqua;
+            margin-top: 20px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            h1,span{
+                font-size: 40px;
+                margin-bottom: 20px;
+            }
+            a{
+                cursor: pointer;
+            }
+        }
+        .Cards{
+            background-color: rgb(255, 0, 0);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            .product-card{
+                display: flex;
+                flex-direction: column;
+               
+                width: 30%;
+            }
+        }
+
+    }
+
+
+
+}
